@@ -1,5 +1,3 @@
-## Configure Probes
-
 Probes have a number of fields that you can use to control the behavior of liveness and readiness checks more precisely:
 
 - `initial_delay_seconds`: Number of seconds after the container has started before liveness or readiness probes are initiated. Defaults to 0 seconds. The minimum value is 0.
