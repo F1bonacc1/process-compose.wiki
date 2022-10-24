@@ -4,3 +4,4 @@
   * [[Readiness Probe]]
   * [[Probes Configuration]]
   * [[Auto Restart When not Ready]]
+* [[Client Mode]]
