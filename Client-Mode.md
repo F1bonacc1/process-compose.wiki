@@ -36,7 +36,7 @@ process-compose -p PORT process -a ADDRESS list
 
 
 ```shell
-aExecute operations on available processes
+Execute operations on available processes
 
 Usage:
   process-compose process [command]
