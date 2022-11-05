@@ -5,3 +5,4 @@
   * [[Probes Configuration]]
   * [[Auto Restart When not Ready]]
 * [[Client Mode]]
+* [[Shortcuts Configuration]]
