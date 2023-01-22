@@ -21,19 +21,20 @@ Start with a base file that defines the canonical configuration for the processe
 **process-compose.yml**
 
 ```yaml
-web:
-  command: "npm start"
-  depends_on:
-  	db:
-    	condition: process_started
-    cache:
-    	condition: process_started
+processes:
+  web:
+    command: "npm start"
+    depends_on:
+      db:
+        condition: process_started
+      cache:
+        condition: process_started
 
-db:
-  command: "pg_ctl start -l logfile"
+  db:
+    command: "pg_ctl start -l logfile"
 
-cache:
-  command: "systemctl start redis"
+  cache:
+    command: "systemctl start redis"
 ```
 
 In this example the development configuration adds debug flags.
