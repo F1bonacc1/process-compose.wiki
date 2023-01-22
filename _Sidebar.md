@@ -6,3 +6,4 @@
   * [[Auto Restart When not Ready]]
 * [[Client Mode]]
 * [[Shortcuts Configuration]]
+* [[Multiple Compose Files]]
