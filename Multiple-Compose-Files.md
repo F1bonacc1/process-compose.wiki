@@ -42,12 +42,13 @@ In this example the development configuration adds debug flags.
 **process-compose.override.yml**
 
 ```yaml
-web:
-  environment:
-    - "DEBUG=true"
+processes:
+  web:
+    environment:
+      - "DEBUG=true"
 
-db:
-  command: "pg_ctl start -l logfile -d"
+  db:
+    command: "pg_ctl start -l logfile -d"
 
 ```
 
@@ -58,13 +59,14 @@ Now, it would be nice to use this `process-compose` app in a production environm
 **process-compose.prod.yml**
 
 ```yaml
-web:
-  environment:
-    - "PRODUCTION=true"
+processes:
+  web:
+    environment:
+      - "PRODUCTION=true"
 
-cache:
-  environment:
-    - "TTL=500"
+  cache:
+    environment:
+      - "TTL=500"
 ```
 
 To deploy with this production `process-compose` file you can run
